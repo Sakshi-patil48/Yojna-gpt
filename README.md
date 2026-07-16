@@ -45,7 +45,7 @@ GitHub: [https://github.com/Sakshi-patil48](https://github.com/Sakshi-patil48)
 ### Home Page
 
 ### Dashboard
-![dashboard](https://drive.google.com/file/d/1CmxoFI93hrv9CY5CgWj9fH8caR3wufK8/view?usp=sharing)
+* [Dashboard](https://drive.google.com/uc?export=view&id=1CmxoFI93hrv9CY5CgWj9fH8caR3wufK8)
 
 ### Features
 ![feature](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshot/Features.png?raw=true)
