@@ -34,6 +34,12 @@ YojnaGPT is designed to simplify access to government scheme information by usin
 - Git & GitHub
 - VS Code
 
+## 👩‍💻 Author
+
+**Sakshi Patil**  
+Computer Science Engineering Student  
+GitHub: [https://github.com/Sakshi-patil48](https://github.com/Sakshi-patil48)
+
 ## 📸 Screenshots
 
 ### Home Page
