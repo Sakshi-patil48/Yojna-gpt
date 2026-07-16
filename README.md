@@ -45,13 +45,13 @@ GitHub: [https://github.com/Sakshi-patil48](https://github.com/Sakshi-patil48)
 ### Home Page
 
 ### Dashboard
-![dashboard](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshots/dashboard.png?raw=true)
+![dashboard](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshot/dashboard.png?raw=true)
 
 ### Features
-![feature](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshots/Features.png?raw=true)
+![feature](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshot/Features.png?raw=true)
 
 ### Profile
-![profile](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshots/profile.png?raw=true)
+![profile](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshot/profile.png?raw=true)
 
 
 
