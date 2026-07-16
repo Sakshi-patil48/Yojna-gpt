@@ -1,4 +1,4 @@
-
+![YojnaGPT Banner](assets/banner.png)
 # 🤖 YojnaGPT
 
 An AI-powered chatbot that helps users discover and understand government schemes easily through an interactive conversational interface.
