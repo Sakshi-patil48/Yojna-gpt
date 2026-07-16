@@ -37,10 +37,11 @@ YojnaGPT is designed to simplify access to government scheme information by usin
 ## 📸 Screenshots
 
 ### Home Page
-![Home](./screenshots/home.png)
+![dashboard](screenshots/dashboard.png)
+![feature](screenshots/Features.png)
+![profile](screenshots/profile.png)
 
-### Chatbot Interface
-![Chatbot](./screenshots/chatbot.png)
+
 
 ## ⚙️ Installation
 
