@@ -48,11 +48,10 @@ GitHub: [https://github.com/Sakshi-patil48](https://github.com/Sakshi-patil48)
 * [Dashboard](https://drive.google.com/uc?export=view&id=1CmxoFI93hrv9CY5CgWj9fH8caR3wufK8)
 
 ### Features
-![feature](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshot/Features.png?raw=true)
+* [Features](https://drive.google.com/uc?export=view&id=1H7_tmVVnjmIeChOkAKuVZRfIiyUlnTwf)
 
 ### Profile
-![profile](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshot/profile.png?raw=true)
-
+* [profile](https://drive.google.com/uc?export=view&id=1OLGJd-YpiiOttBgshlIyDNJp9N9C2PYL)
 
 
 ## ⚙️ Installation
