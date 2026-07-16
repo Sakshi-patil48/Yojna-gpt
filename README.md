@@ -37,9 +37,15 @@ YojnaGPT is designed to simplify access to government scheme information by usin
 ## 📸 Screenshots
 
 ### Home Page
-![dashboard](screenshots/dashboard.png)
-![feature](screenshots/Features.png)
-![profile](screenshots/profile.png)
+
+### Dashboard
+![dashboard](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshots/dashboard.png?raw=true)
+
+### Features
+![feature](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshots/Features.png?raw=true)
+
+### Profile
+![profile](https://github.com/Sakshi-patil48/Yojna-gpt/blob/main/screenshots/profile.png?raw=true)
 
 
 
